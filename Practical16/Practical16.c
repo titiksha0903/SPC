@@ -1,4 +1,4 @@
-#include <stdio.h>
+a)#include <stdio.h>
 int main()
 {
     int i, j;
@@ -12,3 +12,4 @@ int main()
     }
     return 0;
 }
+b)
