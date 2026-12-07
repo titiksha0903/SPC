@@ -1,0 +1,43 @@
+a)#include <stdio.h>
+int factorial(int n)
+{
+    int i, fact = 1;
+    for(i = 1; i <= n; i++)
+    {
+        fact = fact * i;
+    }
+    return fact;
+}
+int main()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    printf("Factorial = %d\n", factorial(n));
+    return 0;
+}
+b)
+#include <stdio.h>
+int isPrime(int n)
+{
+    int i;
+    if(n < 2)
+        return 0;
+    for(i = 2; i < n; i++)
+    {
+        if(n % i == 0)
+            return 0;
+    }
+    return 1;
+}
+int main()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if(isPrime(n))
+        printf("%d is a prime number.\n", n);
+    else
+        printf("%d is not a prime number.\n", n);
+    return 0;
+}
